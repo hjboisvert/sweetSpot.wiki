@@ -6,11 +6,17 @@ Slack: https://slack.com/
 
 ##Sample Documents
 
-Concept Document: https://drive.google.com/file/d/0Bww4Mq2ypKEXRGpISHVEVnRkeVU/view?usp=sharing
+Concept Document: 
 
-World Building Document: https://drive.google.com/file/d/0Bww4Mq2ypKEXbnZXMTRPU1l5cXc/view?usp=sharing
+https://drive.google.com/file/d/0Bww4Mq2ypKEXRGpISHVEVnRkeVU/view?usp=sharing
 
-Game Design Document: https://drive.google.com/drive/u/0/folders/0Bww4Mq2ypKEXNGdnNG8xdGhPXzQ
+World Building Document: 
+
+https://drive.google.com/file/d/0Bww4Mq2ypKEXbnZXMTRPU1l5cXc/view?usp=sharing
+
+Game Design Document: 
+
+https://drive.google.com/drive/u/0/folders/0Bww4Mq2ypKEXNGdnNG8xdGhPXzQ
 
 ##Tutorials
 
