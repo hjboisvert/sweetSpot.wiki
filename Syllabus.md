@@ -77,13 +77,13 @@ Lab – PORT TO OCULUS
 
 ##Week 14 – 5.5 – 
 
-Demo – Testing & Debugging
+Demo – Testing & Debugging - 1st Playable
 
 Lab – TEST & DEBUG
 
 ##Week 15 – 5.12 – 
 
-Demo – User Testing 
+Demo – User Testing - Alpha
 
 Lab – TEST & DEBUG
 
@@ -91,6 +91,6 @@ Lab – TEST & DEBUG
 
 Demo -  None
 
-Lab – INSTALL SPRING SHOW
+Lab – INSTALL SPRING SHOW - Beta
 
-##Week 17 – 5.26 - Final Packaging & Apply to G4C
+##Week 17 – 5.26 - Code Release
