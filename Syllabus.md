@@ -7,7 +7,7 @@ Lab – ASSET PREP (VO, SFX, Music, Graphic Design, Level Design, 3D Modelling C
 
 ##Week 2 – 2.10
 
-Demo –,File Preparation, Integration & Version Control
+Demo – File Preparation, Integration & Version Control
 
 Lab – ASSET PREP (VO, SFX, Music, Graphic Design, Level Design 3D, Modelling Characters, 3D Objects MIA)
 
@@ -25,7 +25,7 @@ Lab – ASSET PREP (VO, SFX, Music, Graphic Design, Level Design 3D, Modelling C
 
 ##Week 5 – 3.3 
 
-Demo – Introduction to C# for Unity
+Demo – Introduction to MonoDevelop & C# Scripting for Unity
 
 Lab – CODING (triggers, AI, lighting/sound, dialogue boxes, GUI, stress meter)
 
