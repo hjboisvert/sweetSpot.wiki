@@ -18,6 +18,18 @@ Game Design Document:
 
 https://drive.google.com/drive/u/0/folders/0Bww4Mq2ypKEXNGdnNG8xdGhPXzQ
 
+##Reference Guides
+
+// Maya
+
+http://help.autodesk.com/view/MAYAUL/2017/ENU/
+
+// Unity
+
+https://docs.unity3d.com/Manual/index.html
+
+https://docs.unity3d.com/ScriptReference/index.html
+
 ##Best Practices
 
 // Unity
