@@ -1,8 +1,8 @@
 ##Project Management Tools
 
-Trello: https://trello.com/
+Trello: https://trello.com/ent3320_gamesvr
 
-Slack: https://slack.com/
+Slack: https://ent3320-gamesvr.slack.com/
 
 ##Sample Documents
 
@@ -18,45 +18,9 @@ Game Design Document:
 
 https://drive.google.com/drive/u/0/folders/0Bww4Mq2ypKEXNGdnNG8xdGhPXzQ
 
-##Tutorials
+##Best Practices
 
-Maya:
-
-There's 41 of these (see right menu in youTube channel):
-
-
-// Materials & Texturing:
-
-https://www.youtube.com/watch?v=geqK1gk2qWE
-
-https://www.youtube.com/watch?v=T-fFpmBYP_Q
-
-http://www.creativebloq.com/3d/how-texture-model-maya-121310050
-
-http://www.digitaltutors.com/learningpath/53-Texturing-in-Maya
-
-https://www.lynda.com/Maya-tutorials/Maya-Essentials-4-Creating-Textures-Materials/96717-2.html
-
-http://wiki.bk.tudelft.nl/toi-pedia/Materials_and_textures
-
-
-// Modelling Characters:
-
-https://www.youtube.com/watch?v=k6K0KmFmThE
-
-https://www.youtube.com/watch?v=sHN1_GBwqcw
-
-http://www.3dtotal.com/tutorial/best_of_tutorials/character/best_of_characters_01.php
-
-https://www.lynda.com/Maya-tutorials/Modeling-Character-Maya/68385-2.html
-
-http://www.digitaltutors.com/learningpath/51-Modeling-for-Character-Artists-in-Maya
-
-https://www.creativecrash.com/maya/tutorials/character/c/
-
-##Unity:
-
-// Best Practices
+// Unity
 
 https://docs.unity3d.com/Manual/HOWTO-importObject.html
 
