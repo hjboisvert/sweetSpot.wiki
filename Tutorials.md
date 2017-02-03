@@ -2,6 +2,8 @@
 
 GitHub for Beginners: https://www.youtube.com/watch?v=0fKg7e37bQE
 
+Getting Started with GitHub & Cloning: https://github.com/zevenrodriguez/mtec/wiki/Getting-Started-with-Github
+
 Command Line for Beginners: https://www.youtube.com/watch?v=HVsySz-h9r4
 
 Markdown Cheatsheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
