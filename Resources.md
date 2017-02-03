@@ -46,7 +46,7 @@ https://docs.unity3d.com/Manual/HOWTO-UIFitContentSize.html
 
 // VR
 
-https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view
+https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view?usp=sharing
 
 ##Free Assets
 
