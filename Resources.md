@@ -44,6 +44,10 @@ https://docs.unity3d.com/Manual/HOWTO-UIMultiResolution.html
 
 https://docs.unity3d.com/Manual/HOWTO-UIFitContentSize.html
 
+// VR
+
+https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view
+
 ##Free Assets
 
 // Textures:
