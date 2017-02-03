@@ -71,7 +71,7 @@ Lab – PORT TO OCULUS
 
 ##Week 13 – 4.28 – 
 
-Demo – Re-connecting Triggers
+Demo – Controls & Positional Tracking
 
 Lab – PORT TO OCULUS 
 
