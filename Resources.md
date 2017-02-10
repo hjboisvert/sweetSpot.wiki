@@ -48,6 +48,10 @@ https://docs.unity3d.com/Manual/HOWTO-UIFitContentSize.html
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view?usp=sharing
 
+// Rigging
+
+https://docs.unity3d.com/Manual/BlenderAndRigify.html
+
 ##Free Assets
 
 // Textures:
