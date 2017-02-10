@@ -25,3 +25,7 @@ https://drive.google.com/drive/u/2/folders/0Bww4Mq2ypKEXUXBuVWxjdFlZX1U
 ##3D Objects
 
 https://drive.google.com/drive/u/2/folders/0By2VjjQkAcKgMXpuVU5mTHdoQ00
+
+##Character References
+
+https://drive.google.com/drive/folders/0Bww4Mq2ypKEXX1pBWi1FUTRoMDg?usp=sharing
