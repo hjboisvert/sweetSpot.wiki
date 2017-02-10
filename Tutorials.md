@@ -65,3 +65,25 @@ https://unity3d.com/learn/tutorials/topics/user-interface-ui
 // Navigation
 
 https://unity3d.com/learn/tutorials/topics/navigation
+
+// Level Design
+
+Preparing Level Design in Photoshop:
+
+http://www.gamasutra.com/blogs/VeerdhawalKhanvilkar/20151116/259474/Designing_Levels_From_Photoshop_to_Unity.php
+
+https://gamedevelopment.tutsplus.com/tutorials/creating-a-3d-city-in-unity-5--cms-26096
+
+Bring into Unity:
+
+https://www.youtube.com/watch?v=tlix0Sb7LLQ
+
+https://www.youtube.com/watch?v=0xYdkxeEOzM
+
+Greybox Pipeline:
+
+https://relay.sc/transcript/around-the-verse-ship-pipeline-pt-1-concept-to-greybox
+
+http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html
+
+http://www.slideshare.net/JoelBurgess/gdc2013-kit-buildingfinal
