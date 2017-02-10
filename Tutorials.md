@@ -66,7 +66,9 @@ https://unity3d.com/learn/tutorials/topics/user-interface-ui
 
 https://unity3d.com/learn/tutorials/topics/navigation
 
-// Level Design
+## Level Design
+
+http://www.gdcvault.com/play/1023556/Level-Design-Workshop-Building-Firewatch
 
 Preparing Level Design in Photoshop:
 
