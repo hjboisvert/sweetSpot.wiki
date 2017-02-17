@@ -38,7 +38,7 @@ http://www.digitaltutors.com/learningpath/51-Modeling-for-Character-Artists-in-M
 
 https://www.creativecrash.com/maya/tutorials/character/c/
 
-// Rigging Characters:
+// Rigging Characters (Make Human > Blender with Rigify Add On):
 
 https://docs.unity3d.com/Manual/BlenderAndRigify.html
 
