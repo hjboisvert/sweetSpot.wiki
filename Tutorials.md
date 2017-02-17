@@ -38,6 +38,16 @@ http://www.digitaltutors.com/learningpath/51-Modeling-for-Character-Artists-in-M
 
 https://www.creativecrash.com/maya/tutorials/character/c/
 
+// Rigging Characters:
+
+https://docs.unity3d.com/Manual/BlenderAndRigify.html
+
+http://blender.stackexchange.com/questions/24154/blender-animation-using-makehuman-files
+
+http://blog.digitaltutors.com/rigging-minutes-blenders-rigify-addon/
+
+https://www.reddit.com/r/blender/comments/2wsj57/step_by_step_guide_to_download_in_rigify_script/
+
 ## Unity
 
 https://unity3d.com/learn/tutorials
