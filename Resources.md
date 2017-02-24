@@ -44,6 +44,10 @@ https://docs.unity3d.com/Manual/HOWTO-UIMultiResolution.html
 
 https://docs.unity3d.com/Manual/HOWTO-UIFitContentSize.html
 
+https://unity3d.com/learn/tutorials/topics/user-interface-ui
+
+https://unity3d.com/learn/tutorials/topics/virtual-reality/user-interfaces-vr
+
 // VR
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view?usp=sharing
