@@ -52,6 +52,12 @@ https://unity3d.com/learn/tutorials/topics/virtual-reality/user-interfaces-vr
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXUlNHRUhkUWJPZjQ/view?usp=sharing
 
+https://unity3d.com/learn/tutorials/topics/virtual-reality/user-interfaces-vr
+
+https://unity3d.com/learn/tutorials/topics/virtual-reality/interaction-vr?playlist=22946
+
+https://developer3.oculus.com/documentation/mobilesdk/latest/concepts/mobile-ui-guidelines-intro/
+
 // Rigging
 
 https://docs.unity3d.com/Manual/BlenderAndRigify.html
