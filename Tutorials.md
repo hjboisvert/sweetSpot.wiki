@@ -24,6 +24,12 @@ https://www.lynda.com/Maya-tutorials/Maya-Essentials-4-Creating-Textures-Materia
 
 http://wiki.bk.tudelft.nl/toi-pedia/Materials_and_textures
 
+// UV Mapping:
+
+https://www.youtube.com/watch?v=eNoMpmYPFjo
+
+https://www.youtube.com/watch?v=G2qFdVr-FEk
+
 // Modelling Characters:
 
 https://www.youtube.com/watch?v=k6K0KmFmThE
