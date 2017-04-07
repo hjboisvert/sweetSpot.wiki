@@ -58,6 +58,10 @@ https://unity3d.com/learn/tutorials/topics/virtual-reality/interaction-vr?playli
 
 https://developer3.oculus.com/documentation/mobilesdk/latest/concepts/mobile-ui-guidelines-intro/
 
+// GUI
+
+https://unity3d.com/learn/tutorials/topics/user-interface-ui/creating-main-menu
+
 // Rigging
 
 https://docs.unity3d.com/Manual/BlenderAndRigify.html
